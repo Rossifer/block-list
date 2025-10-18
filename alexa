@@ -2,7 +2,7 @@
 #url=https://https://github.com/Rossifer/block-list
 #0.0.0.0 jet.amazon
 0.0.0.0 prod.eu.jet.amazon
-#0.0.0.0 juno.alexa.amazon.dev
+0.0.0.0 juno.alexa.amazon.dev
 #0.0.0.0 msh.amazon.com
 #0.0.0.0 msh.amazon.co.uk
 #0.0.0.0 dp-gw-na.amazon.com
